@@ -10,7 +10,7 @@ This is an overview of data and script that I used in my research including wher
 ## Details about where stuff is
 
 The `dnatools` repo is a python package and contains stuff to setup MD simulation for TIES and ESMACS
-involving DNA-intercalator systems. Example scripts are in folders under `/cs/biomd` (see below).
+involving DNA-intercalator systems. Example scripts are in folders under `/cs/biomd/dna-intercalators` (see below).
 
 Some of the subfolders contain scripts that are self explanatory, but here is a rundown:
 
